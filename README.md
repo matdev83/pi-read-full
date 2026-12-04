@@ -6,6 +6,30 @@ Pi extension adding one tool: `read_full`.
 
 ## Install
 
+Install straight from this GitHub repository:
+
+```bash
+pi install git:github.com/matdev83/pi-read-full
+```
+
+The repository URL works too:
+
+```bash
+pi install https://github.com/matdev83/pi-read-full
+```
+
+Pin a commit for a reproducible install:
+
+```bash
+pi install git:github.com/matdev83/pi-read-full@<commit-sha>
+```
+
+Restart `pi` (or run `/reload`) and `read_full` is available. Update later with `pi update --extensions`; remove with `pi remove git:github.com/matdev83/pi-read-full`.
+
+Use the `git:` prefix or a full URL. A bare `matdev83/pi-read-full` is not recognized as a git source — `pi install` treats it as a local path.
+
+### From a local checkout
+
 ```bash
 pi install /absolute/path/to/pi-read-full          # personal settings
 pi install --local /absolute/path/to/pi-read-full  # project settings (run in that project)
