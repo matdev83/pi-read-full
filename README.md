@@ -34,3 +34,7 @@ Relative paths resolve against the session working directory; `@path` is accepte
 - Text files only (UTF-8). Binary files are not decoded into images.
 - No size guardrails by design. Reading a huge file loads all of it into context.
 - No dependencies beyond the packages Pi provides to extensions.
+
+## License
+
+MIT
