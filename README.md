@@ -7,15 +7,17 @@ Pi extension adding one tool: `read_full`.
 ## Install
 
 ```bash
-pi install ./pi-read-full          # personal settings
-pi install --local ./pi-read-full  # project settings
+pi install /absolute/path/to/pi-read-full          # personal settings
+pi install --local /absolute/path/to/pi-read-full  # project settings (run in that project)
 ```
 
 Or try it without installing:
 
 ```bash
-pi -e ./pi-read-full
+pi -e /absolute/path/to/pi-read-full
 ```
+
+`pi install` resolves a local source against the current shell directory, so run it from the parent directory (for example `cd ~/source/repos && pi install ./pi-read-full`) or pass an absolute path. Pi then stores the path relative to the settings file: `~/.pi/agent` for personal scope, `<project>/.pi` for `--local`. Moving either this repository or the agent directory breaks that stored path — re-run the install after a move.
 
 ## Usage
 
